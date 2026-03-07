@@ -1,0 +1,236 @@
+/* Общие стили */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+    background-color: #fff9f9;  /* нежно-розовый фон */
+    color: #333;
+    padding: 20px;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+    background-color: #ffd9df;  /* светло-розовый */
+    padding: 20px;
+    border-radius: 15px;
+}
+
+h1 {
+    color: #d44e6c;
+    font-size: 2em;  /* для телефона чуть позже уменьшим */
+}
+
+h2 {
+    color: #b33b5c;
+    margin: 20px 0 10px;
+    border-bottom: 2px dashed #f9a8b8;
+    padding-bottom: 5px;
+}
+
+.person {
+    background: #ffeef0;
+    padding: 20px;
+    border-radius: 20px;
+    margin-bottom: 30px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+/* Фото в блоках персон */
+.photo img {
+    width: 100%;
+    max-width: 300px;  /* ограничим размер */
+    height: auto;
+    display: block;
+    margin: 15px auto;
+    border-radius: 15px;
+    border: 5px solid white;
+    box-shadow: 0 0 0 2px #f9a8b8; /* двойная рамка */
+}
+
+/* Списки фактов */
+.facts ul {
+    list-style-type: none;  /* убираем стандартные маркеры */
+}
+
+.facts li {
+    background: #ffe1e5;
+    margin: 8px 0;
+    padding: 10px 15px;
+    border-radius: 30px;
+    border-left: 5px solid #d44e6c;
+    font-size: 1.1em;
+}
+
+/* Галереи фото и мемов */
+.gallery-grid, .memes-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+    margin-top: 15px;
+}
+
+.gallery-grid img, .memes-grid img {
+    width: 100%;
+    max-width: 300px;  /* на телефоне будет почти вся ширина */
+    height: auto;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    transition: transform 0.3s;
+}
+
+.gallery-grid img:hover, .memes-grid img:hover {
+    transform: scale(1.02);  /* лёгкое увеличение при наведении */
+}
+
+/* Видео */
+.videos {
+    margin: 30px 0;
+}
+
+.videos video {
+    width: 100%;
+    max-width: 400px;
+    display: block;
+    margin: 15px auto;
+    border-radius: 15px;
+}
+
+/* Подвал */
+footer {
+    text-align: center;
+    margin-top: 40px;
+    color: #888;
+    font-style: italic;
+}
+
+/* Адаптация для телефонов (это и так уже адаптивно, но можем уточнить) */
+@media (max-width: 600px) {
+    body {
+        padding: 10px;
+    }
+    h1 {
+        font-size: 1.8em;
+    }
+    .photo img {
+        max-width: 100%;  /* на телефоне фото займёт всю доступную ширину */
+    }
+    .facts li {
+        font-size: 1em;
+    }
+}
+/* ========== СОВМЕСТНЫЕ ФОТО ========== */
+.together-section {
+    margin: 60px 0;
+    text-align: center;
+}
+
+.together-section h2 {
+    color: #e84342;
+    font-size: 2.2em;
+    margin-bottom: 30px;
+    position: relative;
+}
+
+.together-section h2::after {
+    content: "💕";
+    font-size: 1.5em;
+    display: block;
+    margin-top: 5px;
+}
+
+.together-gallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    padding: 20px;
+}
+
+.together-photo {
+    flex: 1 1 400px;
+    max-width: 500px;
+    border-radius: 30px;
+    overflow: hidden;
+    box-shadow: 0 20px 30px rgba(232, 67, 66, 0.3);
+    border: 5px solid white;
+    transition: transform 0.4s;
+}
+
+.together-photo:hover {
+    transform: scale(1.03) rotate(1deg);
+    box-shadow: 0 30px 40px rgba(253, 121, 168, 0.4);
+}
+
+.together-photo img {
+    width: 100%;
+    height: auto;
+    display: block;
+    transition: transform 0.5s;
+}
+
+.together-photo:hover img {
+    transform: scale(1.05);
+}
+
+/* Для телефонов */
+@media (max-width: 600px) {
+    .together-gallery {
+        gap: 20px;
+    }
+    
+    .together-photo {
+        flex: 1 1 100%;
+    }
+    
+    .together-section h2 {
+        font-size: 1.8em;
+    }
+}
+.pacifico-regular {
+    font-family: "Pacifico", cursive;
+    font-weight: 400;
+    font-style: normal;
+  }
+  .facts li {
+    font-family: 'Pacifico', cursive;
+}
+/* Шрифт для заголовка в шапке */
+header h1 {
+    font-family: 'Pacifico', cursive;
+}
+
+/* Шрифт для подзаголовка (если у него есть класс .subtitle) */
+header .subtitle {
+    font-family: 'Pacifico', cursive;
+}
+
+/* Если подзаголовок просто <p> без класса, можно так: */
+header p {
+    font-family: 'Pacifico', cursive;
+}
+.pacifico-regular {
+    font-family: "Pacifico", cursive;
+    font-weight: 400;
+    font-style: normal;
+  }
+  header p {
+    font-size: 1.3em; /* Увеличит размер примерно на 30% */
+  }
+  .gallery-grid img {
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden; /* для Safari */
+}
+.gallery-grid img {
+    transition: transform 0.3s ease;  /* плавность */
+}
+
+.gallery-grid img:hover {
+    transform: scale(1.1);  /* увеличение на 25% */
+}
